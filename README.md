@@ -1,4 +1,6 @@
 # Labn2
+
+```java
 import java.io.PrintStream;
 import java.util.Scanner;
 import java.io.IOException;
@@ -202,3 +204,4 @@ public class Main {
         }
     }
 }
+```
